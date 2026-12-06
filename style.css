@@ -368,17 +368,15 @@ footer { margin-top: auto; padding-top: 48px; text-align: center; color: var(--m
   .side-section { break-inside: avoid; }
   .ref-box { padding: 3mm 4mm; border-radius: 8px; }
 
-  .projects { grid-template-columns: repeat(4, 1fr); gap: 2.5mm; }
+  /* same 2 x 2 card grid as on screen */
+  .projects { grid-template-columns: repeat(2, 1fr); gap: 3mm; }
   .project { padding: 3mm 3.5mm; border-radius: 8px; }
   .project:hover { box-shadow: none; transform: none; }
   .tags { margin-bottom: 2mm; }
   .project h3 { font-size: 9.5pt; margin-bottom: 1mm; }
   .project p { font-size: 8pt; line-height: 1.4; margin-bottom: 2mm; }
   .tag { font-size: 6.8pt; padding: 1px 6px; }
-  .code-link { display: none; }
-  /* on paper, show the web address instead of "Live demo" */
-  .links a { font-size: 0; }
-  .links a::after { content: attr(href); font-size: 7pt; font-weight: 500; overflow-wrap: anywhere; }
+  .links { font-size: 8.5pt; }
 
   /* avoid cutting things in half across two pages */
   .main h2, .item h3, .item .meta { break-after: avoid; }

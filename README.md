@@ -21,6 +21,7 @@ My personal online CV and portfolio. I'm a Graduate Trainee Software & AI Engine
 ## Project structure
 
 ```
+├── Lincon-Maluleke-CV.pdf  # downloadable CV (regenerate after editing)
 ├── index.html        # content: profile, experience, projects, education
 ├── style.css         # design: layout, colours, phone/tablet and print styles
 └── images/
