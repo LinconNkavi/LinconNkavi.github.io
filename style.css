@@ -149,6 +149,9 @@ a:hover { text-decoration: underline; }
   font-size: 0.78em; font-weight: 600; color: var(--navy);
   background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px;
 }
+/* skills still being learned: lighter, dashed outline */
+.stack li.learning { background: transparent; border-style: dashed; color: var(--muted); }
+.stack li.learning-label { background: none; border: none; padding: 4px 0 4px 6px; color: var(--muted); font-weight: 500; }
 
 /* ---------- 4b. Main content (right, white) ---------- */
 .main {
@@ -358,7 +361,7 @@ footer { margin-top: auto; padding-top: 48px; text-align: center; color: var(--m
   .chips { gap: 4px; }
 
   .actions, footer, .contact-dialog { display: none; }
-  section { margin-top: 4mm; }
+  section { margin-top: 3.5mm; }
   .main h2 { font-size: 12pt; margin-bottom: 2.5mm; }
   .item { padding-bottom: 3mm; }
   .item ul li { margin-bottom: 0.6mm; }
@@ -383,3 +386,9 @@ footer { margin-top: auto; padding-top: 48px; text-align: center; color: var(--m
   .item li, .project, .ref-box, .soft li { break-inside: avoid; }
   .item:not(.long) { break-inside: avoid; }
 }
+
+/* sidebar skills still being learned */
+.chip.learning { background: transparent; border: 1px dashed rgba(255, 255, 255, 0.45); }
+.chip-key { margin-top: 8px; font-size: 0.72em; color: rgba(255, 255, 255, 0.6); display: flex; align-items: center; gap: 6px; }
+.chip-key .chip { font-size: 1em; padding: 0 6px; }
+@media print { .chip-key { display: none; } }
